@@ -1,0 +1,11 @@
+{
+  "name": "stockiq-pro",
+  "version": "1.0.0",
+  "description": "Smart Inventory & Warehouse Management System",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../client && npm install",
+    "dev-backend": "cd backend && npm run dev",
+    "dev-frontend": "cd client && npm start",
+    "seed": "cd backend && node seed.js"
+  }
+}
